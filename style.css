@@ -1,0 +1,14 @@
+body { background: url('https://i.pinimg.com/736x/93/2f/51/932f51f07e05d1c3097483cdfbbc40ae.jpg') center/cover fixed; display: flex; justify-content: center; align-items: center; min-height: 100vh; margin: 0; }
+#contenedor-libro { width: 750px; }
+.hoja { background: #fffcf8; padding: 60px; border-radius: 15px; box-shadow: 0 10px 40px rgba(88, 14, 53, 0.15); display: none; text-align: center; }
+.hoja.activa { display: block; }
+.titulo-portada { font-family: 'Dancing Script', cursive; font-size: 5rem; color: #880e4f; margin: 40px 0; }
+.texto-intro, .texto-final { font-family: 'Playfair Display', serif; font-size: 26px; color: #880e4f; line-height: 1.8; }
+.bloque-texto { overflow: hidden; margin-bottom: 30px; text-align: justify; }
+p { font-family: 'Playfair Display', serif; font-size: 21px; line-height: 1.8; color: #2d1b2e; margin: 0; }
+.foto-img { width: 220px; height: 220px; object-fit: cover; border-radius: 12px; box-shadow: 0 6px 15px rgba(0,0,0,0.15); }
+.foto-img-ancha { width: 300px; height: 220px; object-fit: cover; border-radius: 12px; box-shadow: 0 6px 15px rgba(0,0,0,0.15); }
+.foto-derecha { float: right; margin-left: 25px; }
+.foto-izquierda { float: left; margin-right: 25px; }
+.nav-btn { background: #880e4f; color: white; border: none; padding: 12px 30px; border-radius: 30px; cursor: pointer; font-size: 16px; margin-top: 20px; }
+.btn-group { display: flex; gap: 15px; justify-content: center; }
